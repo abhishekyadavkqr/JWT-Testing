@@ -1,0 +1,54 @@
+[
+  {
+    "ContainingType": "JWT_Testing.Controllers.UserAccessController",
+    "Method": "AdminLogin",
+    "RelativePath": "api/UserAccess/AdminLogin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "user",
+        "Type": "LoginModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JWT_Testing.Controllers.UserAccessController",
+    "Method": "GetAdminProfile",
+    "RelativePath": "api/UserAccess/GetAdminDetails",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JWT_Testing.Controllers.UserAccessController",
+    "Method": "Login",
+    "RelativePath": "api/UserAccess/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "user",
+        "Type": "LoginModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JWT_Testing.Controllers.UserAccessController",
+    "Method": "GetProfile",
+    "RelativePath": "api/UserAccess/me",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

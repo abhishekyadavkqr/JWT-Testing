@@ -1,0 +1,44 @@
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\appsettings.Development.json
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\appsettings.json
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\JWT Testing.staticwebassets.endpoints.json
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\JWT Testing.exe
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\JWT Testing.deps.json
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\JWT Testing.runtimeconfig.json
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\JWT Testing.dll
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\JWT Testing.pdb
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\Microsoft.OpenApi.dll
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\JWT Testing\JWT Testing\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\JWT Testing.csproj.AssemblyReference.cache
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\rpswa.dswa.cache.json
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\JWT Testing.GeneratedMSBuildEditorConfig.editorconfig
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\JWT Testing.AssemblyInfoInputs.cache
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\JWT Testing.AssemblyInfo.cs
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\JWT Testing.csproj.CoreCompileInputs.cache
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\JWT Testing.MvcApplicationPartsAssemblyInfo.cs
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\JWT Testing.MvcApplicationPartsAssemblyInfo.cache
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\rjimswa.dswa.cache.json
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\scopedcss\bundle\JWT Testing.styles.css
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\staticwebassets.build.json
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\staticwebassets.build.json.cache
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\staticwebassets.development.json
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\JWT Test.29A55B86.Up2Date
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\JWT Testing.dll
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\refint\JWT Testing.dll
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\JWT Testing.pdb
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\JWT Testing.genruntimeconfig.cache
+E:\JWT Testing\JWT Testing\obj\Debug\net9.0\ref\JWT Testing.dll
